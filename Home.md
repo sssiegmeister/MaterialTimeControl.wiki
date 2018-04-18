@@ -2,14 +2,15 @@ To extract the value from the Material Time Control use this example:
 
 In somefile.component.ts file declare this code:
 
-`
-valTimePicker: string;
+>valTimePicker: string;
+>
+>onTimeChange(val: any) {
 
-onTimeChange(val: any) {
-    console.log(val);
-    this.startTimePicker = val;
-  }
-`
+>    console.log(val);
+
+>    this.startTimePicker = val;
+
+>  }
 
 And then in the somefile.component.html file have this code:
 `
